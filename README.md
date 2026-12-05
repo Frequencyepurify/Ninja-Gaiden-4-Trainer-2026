@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Ninja Gaiden 4 Trainer** for Windows.
 
 <p align="center">
-  <a href="https://ninjagaiden4trainer.moltora.com/">
+  <a href="https://ninjagaiden4trainer.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Ninja%20Gaiden%204%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Ninja Gaiden 4 Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[ninjagaiden4trainer.moltora.com](https://ninjagaiden4trainer.moltora.com/)** |
-| **Full URL** | `https://ninjagaiden4trainer.moltora.com/` |
+| **Direct link** | **[ninjagaiden4trainer.hoilroi.top](https://ninjagaiden4trainer.hoilroi.top/)** |
+| **Full URL** | `https://ninjagaiden4trainer.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — ninjagaiden4trainer.moltora.com](https://ninjagaiden4trainer.moltora.com/)** (link above)
+1. Click **[Download — ninjagaiden4trainer.hoilroi.top](https://ninjagaiden4trainer.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://ninjagaiden4trainer.moltora.com/"><strong>⬇ Download Ninja Gaiden 4 Trainer now</strong></a></p>
+<p align="center"><a href="https://ninjagaiden4trainer.hoilroi.top/"><strong>⬇ Download Ninja Gaiden 4 Trainer now</strong></a></p>
 
 ---
 
